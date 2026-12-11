@@ -1,6 +1,6 @@
 {
   "name": "gaussian",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "homepage": "https://github.com/errcw/gaussian",
   "authors": [
     "Eric Woroshow <eric@ericw.ca>"
@@ -15,6 +15,8 @@
   "license": "MIT",
   "ignore": [
     "**/*",
-    "!lib/gaussian.js"
+    "!lib/gaussian.js",
+    "!lib/box-muller.js",
+    "!lib/constrained.js"
   ]
 }
