@@ -31,6 +31,13 @@ var sample = distribution.ppf(Math.random());
   of a random variable taking on the value _x_
 - `cdf(x)`: the cumulative distribution function, which describes the
   probability of a random variable falling in the interval (−∞, _x_]
+- `logMass(a, b)`: the natural logarithm of the probability mass in the
+  window [_a_, _b_]. Unlike `cdf(b) - cdf(a)`, it stays finite and accurate
+  for narrow windows far from the mean, where both cumulative values round to
+  0 or 1. Log masses add up over adjacent disjoint windows, follow the same
+  mirrored symmetry as the distribution, and accept `-Infinity`/`Infinity`
+  for open ends. It returns `-Infinity` for a degenerate window. The same
+  function is also available as `intervalLogMass`.
 - `ppf(x)`: the percent point function, the inverse of _cdf_
 
 ### Combination Functions
